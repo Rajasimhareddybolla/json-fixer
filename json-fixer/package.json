@@ -1,0 +1,12 @@
+{
+  "name": "json-fixer",
+  "version": "1.0.0",
+  "description": "Fix broken JSON responses from LLMs deterministically",
+  "main": "index.js",
+  "scripts": {
+    "example": "node examples/basic_usage.js"
+  },
+  "keywords": ["json", "llm", "openai", "gemini", "parser", "fixer"],
+  "author": "Raja",
+  "license": "MIT"
+}
